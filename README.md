@@ -2,11 +2,11 @@
 
 Révisions de maths en vidéos : la théorie des graphes et les algorithmes classiques, en animations.
 
-Vingt-trois vidéos en français qui expliquent la théorie des graphes et les algorithmes classiques, du vocabulaire de base jusqu'à Dijkstra, Bellman-Ford, Kruskal, Prim et PageRank, puis des compléments issus des feuilles de TD (atteignabilité, forêts, circuits, modélisation, ordonnancement), une synthèse pour choisir son algorithme, le corrigé en tableau de deux exercices de TD (Bellman-Ford et Dijkstra), et une application concrète : le routage dans Internet. Elles sont animées avec [Manim](https://www.manim.community/) (Community Edition) : fond noir, graphes en blanc, mots clés en couleur, formules en LaTeX.
+Vingt-quatre vidéos en français qui expliquent la théorie des graphes et les algorithmes classiques, du vocabulaire de base jusqu'à Dijkstra, Bellman-Ford, Kruskal, Prim et PageRank, puis des compléments issus des feuilles de TD (atteignabilité, forêts, circuits, modélisation, ordonnancement), une synthèse pour choisir son algorithme, le corrigé en tableau de deux exercices de TD (Bellman-Ford et Dijkstra), et deux applications concrètes : le routage dans Internet et un GPS sur la carte de l'Île-de-France. Elles sont animées avec [Manim](https://www.manim.community/) (Community Edition) : fond noir, graphes en blanc, mots clés en couleur, formules en LaTeX.
 
 Chaque chapitre suit le même schéma : un titre centré qui dézoome, les **formules avec leurs explications**, un dézoom sur un **exemple concret**, puis des **démonstrations pas à pas**. Pour les algorithmes, le pseudo-code s'exécute ligne par ligne à l'écran, avec la file, la pile ou les distances qui évoluent en direct.
 
-> Les rendus 480p sont versionnés dans `media/videos/` (≈ 126 Mo). Les fichiers intermédiaires de Manim (morceaux de vidéo, SVG, `.tex`) sont ignorés par Git.
+> Les rendus 480p sont versionnés dans `media/videos/` (≈ 143 Mo). Les fichiers intermédiaires de Manim (morceaux de vidéo, SVG, `.tex`) sont ignorés par Git.
 
 ## Chapitres
 
@@ -35,6 +35,7 @@ Chaque chapitre suit le même schéma : un titre centré qui dézoome, les **for
 | 21 | Bellman-Ford en tableau | méthode du tableau π^k / pred, corrigé du TD2 (exercice 3), variante avec circuit négatif détecté | [BellmanTableau.mp4](media/videos/ch21_bellman_tableau/480p15/BellmanTableau.mp4) |
 | 22 | Dijkstra en tableau | méthode du tableau π, pred avec les ensembles P et T, corrigé du TD1 (exercice 5), complexité en O(n²) | [DijkstraTableau.mp4](media/videos/ch22_dijkstra_tableau/480p15/DijkstraTableau.mp4) |
 | 23 | Dijkstra dans Internet : le routage | réseau de routeurs, état de liens (principe d'OSPF), table de routage et prochain saut, voyage d'un paquet, panne d'une liaison | [DijkstraRoutage.mp4](media/videos/ch23_dijkstra_routage/480p15/DijkstraRoutage.mp4) |
+| 24 | Dijkstra dans ton GPS | carte d'Île-de-France (Paris, préfectures et sous-préfectures), distances estimées, arrêt anticipé, itinéraire, route coupée | [DijkstraGPS.mp4](media/videos/ch24_dijkstra_gps/480p15/DijkstraGPS.mp4) |
 
 ## Dépendances
 
@@ -79,7 +80,7 @@ uv run manim -pqh graphs_algos/ch08_bfs.py ParcoursLargeur     # qualité finale
 uv run manim -ql -s graphs_algos/ch08_bfs.py ParcoursLargeur   # image finale seulement
 ```
 
-La scène à passer en argument est indiquée dans la colonne « Vidéo » (nom du fichier `.mp4`) ; l'architecture détaille la correspondance fichier ↔ scène. Les vidéos sont écrites dans `media/videos/<chapitre>/<qualité>/`. Les chapitres 5 à 23 prennent plusieurs minutes à rendre.
+La scène à passer en argument est indiquée dans la colonne « Vidéo » (nom du fichier `.mp4`) ; l'architecture détaille la correspondance fichier ↔ scène. Les vidéos sont écrites dans `media/videos/<chapitre>/<qualité>/`. Les chapitres 5 à 24 prennent plusieurs minutes à rendre.
 
 ## Organisation du dépôt
 
@@ -89,7 +90,7 @@ revisions-maths/
 │   ├── common.py        # palette, scène de base, helpers de graphes
 │   ├── algo.py          # pseudo-code surligné, file / pile animées
 │   ├── ordonnancement.py # données communes aux chapitres 18 et 19 (TD2, exercice 7)
-│   └── ch01_…ch23_*.py  # un fichier par chapitre (chapitres 1 à 23)
+│   └── ch01_…ch24_*.py  # un fichier par chapitre (chapitres 1 à 24)
 ├── media/videos/        # vidéos 480p versionnées (le reste de media/ est ignoré)
 ├── ARCHITECTURE.md      # conception détaillée du code
 ├── LICENSE              # MIT

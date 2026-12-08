@@ -11,7 +11,7 @@ flowchart LR
     manim["manim (bibliothèque)"] --> common
     common["common.py<br/>palette, SceneGraphes, graphes"] --> c16["ch01 … ch06<br/>notions de base"]
     common --> algo
-    algo["algo.py<br/>PanneauCode, Conteneur,<br/>graphes d'exemple, arcs"] --> c714["ch07 … ch17, ch20 … ch23<br/>arbres, algorithmes, compléments"]
+    algo["algo.py<br/>PanneauCode, Conteneur,<br/>graphes d'exemple, arcs"] --> c714["ch07 … ch17, ch20 … ch24<br/>arbres, algorithmes, compléments"]
     algo --> ordo["ordonnancement.py<br/>données du TD2, ex. 7"]
     ordo --> c1819["ch18, ch19<br/>ordonnancement"]
     c16 --> media[("media/videos/<br/>*.mp4")]
@@ -19,7 +19,7 @@ flowchart LR
     c1819 --> media
 ```
 
-Règle de dépendance : `common.py` ne dépend que de Manim ; `algo.py` dépend de `common.py` ; les chapitres 1 à 6 n'importent que `common.py`, les chapitres 7 à 17 et 20 à 23 importent aussi `algo.py`, et les chapitres 18 et 19 importent `ordonnancement.py` (qui dépend de `algo.py`). Aucun chapitre n'importe un autre chapitre.
+Règle de dépendance : `common.py` ne dépend que de Manim ; `algo.py` dépend de `common.py` ; les chapitres 1 à 6 n'importent que `common.py`, les chapitres 7 à 17 et 20 à 24 importent aussi `algo.py`, et les chapitres 18 et 19 importent `ordonnancement.py` (qui dépend de `algo.py`). Aucun chapitre n'importe un autre chapitre.
 
 ## 2. Arborescence
 
@@ -37,6 +37,7 @@ revisions-maths/
 │   ├── ordonnancement.py        # données et helpers communs aux chapitres 18 et 19
 │   └── ch18_ordonnancement.py   ch19_delais_maximaux.py    ch20_choisir_algorithme.py
 │   ├── ch21_bellman_tableau.py  ch22_dijkstra_tableau.py   ch23_dijkstra_routage.py
+│   ├── ch24_dijkstra_gps.py
 ├── media/
 │   └── videos/<chapitre>/480p15/*.mp4   # seul élément de media/ versionné
 ├── pyproject.toml  uv.lock  .python-version   # environnement (uv)
@@ -74,8 +75,9 @@ Les scènes se lancent **depuis la racine** : `uv run manim -ql graphs_algos/ch0
 | `ch21_bellman_tableau.py` | `BellmanTableau` | `algo` |
 | `ch22_dijkstra_tableau.py` | `DijkstraTableau` | `algo` |
 | `ch23_dijkstra_routage.py` | `DijkstraRoutage` | `algo` |
+| `ch24_dijkstra_gps.py` | `DijkstraGPS` | `algo` |
 
-Les modules `algo` ré-exportent `common` (`from common import *`), d'où l'unique `from algo import *` des chapitres 8 à 17 et 20 à 23. `ordonnancement` ré-exporte `algo`.
+Les modules `algo` ré-exportent `common` (`from common import *`), d'où l'unique `from algo import *` des chapitres 8 à 17 et 20 à 24. `ordonnancement` ré-exporte `algo`.
 
 ## 3. Le schéma d'un chapitre
 

@@ -2,7 +2,7 @@
 
 Révisions de maths en vidéos [Manim](https://www.manim.community/) (Community Edition), en français : fond noir, mots clés en couleur, formules en LaTeX.
 
-Cette branche est consacrée aux **probabilités et statistiques**. Elle est en cours : les **blocs A** (modèle probabiliste, chapitres 1 à 6) et **B** (conditionnement, chapitres 7 à 9) sont terminés et rendus en 480p, figés dans les tags `v2.0` (bloc A) et `v2.1` (blocs A et B). Elle repart du socle commun du projet (palette, scène de base, outils d'animation), sans les chapitres de graphes.
+Cette branche est consacrée aux **probabilités et statistiques**. Elle est en cours : les **blocs A** (modèle probabiliste, chapitres 1 à 6), **B** (conditionnement, chapitres 7 à 9) et **C** (variables aléatoires et lois usuelles, chapitres 10 à 15) sont terminés et rendus en 480p, figés dans les tags `v2.0` (bloc A), `v2.1` (blocs A et B) et `v2.2` (blocs A, B et C). Elle repart du socle commun du projet (palette, scène de base, outils d'animation), sans les chapitres de graphes.
 
 > Les 14 vidéos sur la **théorie des graphes** (BFS, DFS, Dijkstra, Bellman-Ford, Kruskal, Prim, PageRank…) sont sur la branche [`graph_algo`](https://github.com/sikoso774/revisions-maths/tree/graph_algo), figées dans les tags `v1.0` et `v1.1`.
 
@@ -21,8 +21,14 @@ Chaque chapitre : cartes de formules LaTeX, puis démonstration animée (dés, u
 | 7 | Probabilité conditionnelle | P(A∣B) = P(A∩B)/P(B), l'univers qui se restreint, exercice 2.4.1 | `ch07_probabilite_conditionnelle` |
 | 8 | Indépendance | deux dés, P(A∣B) = P(A), indépendants ≠ incompatibles, P(A∣B) ≠ P(B∣A) | `ch08_independance` |
 | 9 | Probabilités totales et Bayes | partition, formules de Bayes, QCM (exercice 2.4.2) et assurance (exercice 2.4.3) | `ch09_totales_bayes` |
+| 10 | Variable aléatoire et loi | somme de deux dés, diagramme en bâtons, simulation, parité, partition, exercices 3.1.1 à 3.1.4 | `ch10_variable_aleatoire` |
+| 11 | Fonction de répartition | escalier, sauts et loi, lecture de F, système sur les paramètres, exercices 3.1.6 et 3.1.7 | `ch11_fonction_repartition` |
+| 12 | Variable continue et densité | aire sous la courbe, P(X = x) = 0, F' = f, espérance et variance, exercices 3.1.8 et 3.1.9 | `ch12_densite` |
+| 13 | Espérance, variance, indépendance | linéarité, covariance, V(X+Y), indépendance de deux variables, réciproque fausse, exercice 3.1.5 | `ch13_esperance_independance` |
+| 14 | Lois discrètes usuelles | binomiale, Poisson, approximation, géométrique, simulation, exercices 3.2.1 à 3.2.3 | `ch14_lois_discretes` |
+| 15 | Lois continues usuelles | uniforme, exponentielle sans mémoire, normale, runif, commandes R, exercices 3.2.4 à 3.2.7 | `ch15_lois_continues` |
 
-**À venir** : variables aléatoires (loi, fonction de répartition, densité, espérance et variance), lois usuelles, convergences, statistique inférentielle.
+**À venir** : quantiles et simulation, convergences (loi des grands nombres, théorème central limite), statistique inférentielle, régression linéaire.
 
 ## Dépendances
 
